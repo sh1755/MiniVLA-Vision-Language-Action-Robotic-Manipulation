@@ -1,0 +1,219 @@
+time,policy,instruction,result,steps,speed,dry_run
+23:05:13,policy.pt,grab the blue block,fail,101,1.0,False
+23:05:25,policy.pt,grab the blue block,fail,101,1.0,False
+23:05:31,policy.pt,grab the blue block,success,41,1.0,False
+23:10:31,policy.pt,grab the red block,success,41,1.0,False
+23:10:34,policy.pt,grab the green block,success,41,1.0,False
+23:10:37,policy.pt,please pick the blue one,success,41,1.0,False
+23:10:41,policy.pt,lift the red cube,success,41,1.0,False
+23:10:44,policy.pt,grab the green block,success,41,1.0,False
+23:10:47,policy.pt,get the blue cube,success,41,1.0,False
+23:10:50,policy.pt,lift the red cube,success,41,1.0,False
+23:10:53,policy.pt,lift the green cube,success,41,1.0,False
+23:10:56,policy.pt,pick up the blue cube,success,41,1.0,False
+23:10:59,policy.pt,grab the red block,success,41,1.0,False
+23:11:02,policy.pt,please pick the green one,success,41,1.0,False
+23:11:05,policy.pt,pick up the blue cube,success,41,1.0,False
+23:11:08,policy.pt,get the red cube,success,41,1.0,False
+23:11:11,policy.pt,please pick the green one,success,41,1.0,False
+23:11:14,policy.pt,please pick the blue one,success,41,1.0,False
+23:11:17,policy.pt,pick up the red cube,success,41,1.0,False
+23:11:20,policy.pt,lift the green cube,success,41,1.0,False
+23:11:23,policy.pt,please pick the blue one,success,41,1.0,False
+23:11:26,policy.pt,grab the red block,success,41,1.0,False
+23:11:29,policy.pt,lift the green cube,success,41,1.0,False
+23:11:32,policy.pt,please pick the blue one,success,41,1.0,False
+23:11:35,policy.pt,please pick the red one,success,41,1.0,False
+23:11:38,policy.pt,please pick the green one,success,41,1.0,False
+23:11:41,policy.pt,lift the blue cube,success,41,1.0,False
+23:11:44,policy.pt,grab the red block,success,41,1.0,False
+23:11:47,policy.pt,grab the green block,success,41,1.0,False
+23:11:50,policy.pt,get the blue cube,success,41,1.0,False
+23:11:53,policy.pt,pick up the red cube,success,41,1.0,False
+23:11:56,policy.pt,lift the green cube,success,41,1.0,False
+23:11:59,policy.pt,get the blue cube,success,41,1.0,False
+23:13:01,policy.pt,could you grab the green block,fail,101,1.0,False
+23:13:07,policy.pt,could you grab the green block,success,41,1.0,False
+23:13:17,policy.pt,could you grab the green block,fail,101,1.0,False
+23:13:25,policy.pt,could you grab the green block,fail,101,1.0,False
+23:13:39,policy.pt,could you grab the green block,fail,101,1.0,False
+23:13:49,policy.pt,could you grab the green block,fail,101,1.0,False
+23:14:34,policy.pt,could you grab the green block,fail,101,1.0,False
+23:14:44,policy.pt,could you grab the green block,success,41,1.0,False
+23:19:11,policy.pt,could you grab the green block,fail,101,1.0,False
+23:19:21,policy.pt,could you grab the green block,fail,101,1.0,False
+23:25:52,policy.pt,could you grab the green block,success,41,1.0,False
+23:25:55,policy.pt,could you grab the green block,success,41,1.0,False
+23:25:59,policy.pt,could you grab the green block,success,41,1.0,False
+23:26:02,policy.pt,could you grab the green block,success,43,1.0,False
+23:26:06,policy.pt,could you grab the green block,success,41,1.0,False
+23:26:10,policy.pt,could you grab the green block,success,41,1.0,False
+23:26:14,policy.pt,could you grab the green block,success,41,1.0,False
+23:26:17,policy.pt,could you grab the green block,success,41,1.0,False
+23:26:21,policy.pt,could you grab the green block,success,41,1.0,False
+23:26:24,policy.pt,could you grab the green block,success,41,1.0,False
+23:26:40,policy.pt,pick up the red cube,success,41,1.0,False
+23:26:43,policy.pt,please pick the green one,success,41,1.0,False
+23:26:46,policy.pt,please pick the blue one,success,41,1.0,False
+23:26:49,policy.pt,please pick the red one,success,41,1.0,False
+23:26:52,policy.pt,lift the green cube,success,41,1.0,False
+23:26:56,policy.pt,lift the blue cube,success,41,1.0,False
+23:26:59,policy.pt,pick up the red cube,success,41,1.0,False
+23:27:02,policy.pt,lift the green cube,success,41,1.0,False
+23:27:06,policy.pt,get the blue cube,success,41,1.0,False
+23:27:09,policy.pt,get the red cube,success,41,1.0,False
+23:27:12,policy.pt,lift the green cube,success,41,1.0,False
+23:27:16,policy.pt,pick up the blue cube,success,41,1.0,False
+23:27:19,policy.pt,please pick the red one,success,41,1.0,False
+23:27:22,policy.pt,please pick the green one,success,41,1.0,False
+23:27:26,policy.pt,get the blue cube,success,41,1.0,False
+23:27:29,policy.pt,grab the red block,success,41,1.0,False
+23:27:32,policy.pt,pick up the green cube,success,41,1.0,False
+23:27:36,policy.pt,please pick the blue one,success,41,1.0,False
+23:27:39,policy.pt,pick up the red cube,success,41,1.0,False
+23:27:42,policy.pt,pick up the green cube,success,41,1.0,False
+23:27:46,policy.pt,lift the blue cube,success,41,1.0,False
+23:27:49,policy.pt,get the red cube,success,41,1.0,False
+23:27:52,policy.pt,grab the green block,success,41,1.0,False
+23:27:56,policy.pt,pick up the blue cube,success,41,1.0,False
+23:27:59,policy.pt,grab the red block,success,41,1.0,False
+23:28:02,policy.pt,grab the green block,success,41,1.0,False
+23:28:06,policy.pt,get the blue cube,success,41,1.0,False
+23:28:09,policy.pt,get the red cube,success,41,1.0,False
+23:28:12,policy.pt,pick up the green cube,success,43,1.0,False
+23:28:16,policy.pt,please pick the blue one,success,41,1.0,False
+23:29:38,policy.pt,please pick the red one,success,41,1.0,False
+23:29:41,policy.pt,get the green cube,success,41,1.0,False
+23:29:44,policy.pt,please pick the blue one,success,41,1.0,False
+23:29:47,policy.pt,pick up the red cube,success,41,1.0,False
+23:29:50,policy.pt,grab the green block,success,41,1.0,False
+23:29:53,policy.pt,please pick the blue one,success,41,1.0,False
+23:29:56,policy.pt,grab the red block,success,41,1.0,False
+23:29:59,policy.pt,get the green cube,success,41,1.0,False
+23:30:02,policy.pt,please pick the blue one,success,43,1.0,False
+23:30:05,policy.pt,lift the red cube,success,41,1.0,False
+23:30:08,policy.pt,lift the green cube,success,41,1.0,False
+23:30:11,policy.pt,lift the blue cube,success,41,1.0,False
+23:30:14,policy.pt,lift the red cube,success,41,1.0,False
+23:30:17,policy.pt,pick up the green cube,success,41,1.0,False
+23:30:20,policy.pt,get the blue cube,success,41,1.0,False
+23:30:24,policy.pt,grab the red block,success,41,1.0,False
+23:30:27,policy.pt,pick up the green cube,success,41,1.0,False
+23:30:30,policy.pt,lift the blue cube,success,41,1.0,False
+23:30:34,policy.pt,grab the red block,success,41,1.0,False
+23:30:37,policy.pt,please pick the green one,success,41,1.0,False
+23:30:40,policy.pt,please pick the blue one,success,41,1.0,False
+23:30:43,policy.pt,please pick the red one,success,41,1.0,False
+23:30:47,policy.pt,lift the green cube,success,41,1.0,False
+23:30:50,policy.pt,get the blue cube,success,41,1.0,False
+23:30:53,policy.pt,get the red cube,success,41,1.0,False
+23:30:57,policy.pt,please pick the green one,success,46,1.0,False
+23:31:01,policy.pt,please pick the blue one,success,41,1.0,False
+23:31:04,policy.pt,grab the red block,success,41,1.0,False
+23:31:09,policy.pt,pick up the green cube,success,43,1.0,False
+23:31:12,policy.pt,get the blue cube,success,41,1.0,False
+23:31:16,policy.pt,pick up the red cube,success,41,1.0,False
+23:31:20,policy.pt,lift the green cube,success,41,1.0,False
+23:31:23,policy.pt,get the blue cube,success,41,1.0,False
+23:31:27,policy.pt,please pick the red one,success,41,1.0,False
+23:31:31,policy.pt,pick up the green cube,success,41,1.0,False
+23:31:34,policy.pt,please pick the blue one,success,41,1.0,False
+23:31:38,policy.pt,lift the red cube,success,41,1.0,False
+23:31:42,policy.pt,lift the green cube,success,41,1.0,False
+23:31:45,policy.pt,pick up the blue cube,success,41,1.0,False
+23:31:49,policy.pt,get the red cube,success,41,1.0,False
+23:31:53,policy.pt,please pick the green one,success,41,1.0,False
+23:31:56,policy.pt,lift the blue cube,success,41,1.0,False
+23:32:00,policy.pt,grab the red block,success,41,1.0,False
+23:32:03,policy.pt,get the green cube,success,41,1.0,False
+23:32:07,policy.pt,grab the blue block,success,41,1.0,False
+23:32:11,policy.pt,pick up the red cube,success,41,1.0,False
+23:32:15,policy.pt,get the green cube,success,41,1.0,False
+23:32:18,policy.pt,lift the blue cube,success,41,1.0,False
+23:32:22,policy.pt,please pick the red one,success,41,1.0,False
+23:32:26,policy.pt,pick up the green cube,success,41,1.0,False
+23:32:29,policy.pt,pick up the blue cube,success,41,1.0,False
+23:32:33,policy.pt,lift the red cube,success,41,1.0,False
+23:32:38,policy.pt,please pick the green one,success,55,1.0,False
+23:32:42,policy.pt,please pick the blue one,success,41,1.0,False
+23:32:45,policy.pt,please pick the red one,success,41,1.0,False
+23:32:49,policy.pt,get the green cube,success,41,1.0,False
+23:32:53,policy.pt,please pick the blue one,success,41,1.0,False
+23:32:57,policy.pt,get the red cube,success,43,1.0,False
+23:33:00,policy.pt,please pick the green one,success,41,1.0,False
+23:33:04,policy.pt,pick up the blue cube,success,41,1.0,False
+23:33:08,policy.pt,please pick the red one,success,41,1.0,False
+23:33:11,policy.pt,grab the green block,success,41,1.0,False
+23:33:15,policy.pt,pick up the blue cube,success,41,1.0,False
+23:33:19,policy.pt,pick up the red cube,success,41,1.0,False
+23:33:22,policy.pt,please pick the green one,success,41,1.0,False
+23:33:26,policy.pt,get the blue cube,success,41,1.0,False
+23:33:30,policy.pt,get the red cube,success,46,1.0,False
+23:33:34,policy.pt,please pick the green one,success,41,1.0,False
+23:33:38,policy.pt,lift the blue cube,success,41,1.0,False
+23:33:42,policy.pt,please pick the red one,success,41,1.0,False
+23:33:46,policy.pt,get the green cube,success,41,1.0,False
+23:33:49,policy.pt,lift the blue cube,success,41,1.0,False
+23:33:53,policy.pt,grab the red block,success,41,1.0,False
+23:33:57,policy.pt,get the green cube,success,41,1.0,False
+23:34:01,policy.pt,get the blue cube,success,41,1.0,False
+23:34:04,policy.pt,please pick the red one,success,41,1.0,False
+23:34:08,policy.pt,please pick the green one,success,41,1.0,False
+23:34:11,policy.pt,please pick the blue one,success,41,1.0,False
+23:34:15,policy.pt,grab the red block,success,41,1.0,False
+23:34:19,policy.pt,grab the green block,success,44,1.0,False
+23:34:23,policy.pt,please pick the blue one,success,41,1.0,False
+23:34:26,policy.pt,pick up the red cube,success,41,1.0,False
+23:34:30,policy.pt,pick up the green cube,success,41,1.0,False
+23:34:34,policy.pt,please pick the blue one,success,41,1.0,False
+23:34:37,policy.pt,please pick the red one,success,41,1.0,False
+23:34:41,policy.pt,pick up the green cube,success,41,1.0,False
+23:34:45,policy.pt,please pick the blue one,success,41,1.0,False
+23:34:48,policy.pt,lift the red cube,success,41,1.0,False
+23:34:52,policy.pt,grab the green block,success,41,1.0,False
+23:34:55,policy.pt,lift the blue cube,success,41,1.0,False
+23:34:59,policy.pt,please pick the red one,success,41,1.0,False
+23:35:03,policy.pt,get the green cube,success,41,1.0,False
+23:35:06,policy.pt,lift the blue cube,success,41,1.0,False
+23:35:10,policy.pt,pick up the red cube,success,41,1.0,False
+23:35:14,policy.pt,grab the green block,success,41,1.0,False
+23:35:18,policy.pt,pick up the blue cube,success,41,1.0,False
+23:35:21,policy.pt,pick up the red cube,success,41,1.0,False
+23:35:25,policy.pt,please pick the green one,success,41,1.0,False
+23:35:29,policy.pt,grab the blue block,success,41,1.0,False
+23:35:32,policy.pt,lift the red cube,success,41,1.0,False
+23:36:13,policy.pt,Can you please lift the blue cube for me?,fail,101,1.0,False
+23:36:18,policy.pt,Can you please lift the blue cube for me?,success,42,1.0,False
+23:36:26,policy.pt,Can you please lift the blue cube for me?,success,42,1.0,False
+23:36:37,policy.pt,Can you please lift the blue cube for me?,fail,101,1.0,False
+23:36:43,policy.pt,Can you please lift the blue cube for me?,success,42,1.0,False
+23:38:36,policy.pt,lift the blue cube,success,41,1.0,False
+23:38:40,policy.pt,lift the blue cube,success,41,1.0,False
+23:38:43,policy.pt,lift the blue cube,success,41,1.0,False
+23:38:47,policy.pt,lift the blue cube,success,41,1.0,False
+23:38:50,policy.pt,lift the blue cube,success,41,1.0,False
+23:38:54,policy.pt,lift the blue cube,success,41,1.0,False
+23:38:58,policy.pt,lift the blue cube,success,41,1.0,False
+23:39:01,policy.pt,lift the blue cube,success,41,1.0,False
+23:39:04,policy.pt,lift the blue cube,success,41,1.0,False
+23:39:08,policy.pt,lift the blue cube,success,41,1.0,False
+23:39:12,policy.pt,lift the blue cube,success,41,1.0,False
+23:39:15,policy.pt,lift the blue cube,success,41,1.0,False
+23:39:19,policy.pt,lift the blue cube,success,41,1.0,False
+23:39:22,policy.pt,lift the blue cube,success,41,1.0,False
+23:39:26,policy.pt,lift the blue cube,success,41,1.0,False
+23:39:30,policy.pt,lift the blue cube,success,41,1.0,False
+23:39:34,policy.pt,lift the blue cube,success,41,1.0,False
+23:39:38,policy.pt,lift the blue cube,success,41,1.0,False
+23:39:42,policy.pt,lift the blue cube,success,41,1.0,False
+23:39:45,policy.pt,lift the blue cube,success,41,1.0,False
+23:39:49,policy.pt,lift the blue cube,success,41,1.0,False
+23:39:52,policy.pt,lift the blue cube,success,41,1.0,False
+23:39:55,policy.pt,lift the blue cube,success,41,1.0,False
+23:39:59,policy.pt,lift the blue cube,success,41,1.0,False
+23:40:02,policy.pt,lift the blue cube,success,41,1.0,False
+23:40:06,policy.pt,lift the blue cube,success,41,1.0,False
+23:40:09,policy.pt,lift the blue cube,success,41,1.0,False
+23:40:13,policy.pt,lift the blue cube,success,41,1.0,False
+23:40:17,policy.pt,lift the blue cube,success,41,1.0,False
+23:40:21,policy.pt,lift the blue cube,success,41,1.0,False

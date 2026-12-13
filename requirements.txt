@@ -1,0 +1,6 @@
+numpy
+torch
+opencv-python
+pyrealsense2
+panda-python
+pybullet   # only needed for --fake testing

@@ -1,0 +1,45 @@
+{
+  "robot_ip": "172.16.0.2",
+  "camera_mode": "wrist",
+  "camera_width": 640,
+  "camera_height": 480,
+  "camera_fps": 30,
+  "crop": null,
+  "image_size": 64,
+  "rate_hz": 10,
+  "max_step_m": 0.015,
+  "keyboard_step_m": 0.01,
+  "min_motion_m": 0.002,
+  "home_q": null,
+  "workspace": [
+    [
+      0.3598000109195709,
+      -0.21969999372959137,
+      0.013700000010430813
+    ],
+    [
+      0.6406000256538391,
+      0.21889999508857727,
+      0.4307999908924103
+    ]
+  ],
+  "workspace_margin_m": 0.02,
+  "cube_width_m": 0.045,
+  "grasp_force_n": 20.0,
+  "translational_stiffness": 500.0,
+  "rotational_stiffness": 30.0,
+  "target_filter": 0.01,
+  "max_episode_s": 40,
+  "colours": [
+    "red",
+    "green",
+    "blue"
+  ],
+  "templates": [
+    "pick up the {c} cube",
+    "grab the {c} block",
+    "lift the {c} cube",
+    "please pick the {c} one",
+    "get the {c} cube"
+  ]
+}
