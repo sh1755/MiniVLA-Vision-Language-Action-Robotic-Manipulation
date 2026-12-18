@@ -253,3 +253,19 @@ The repository includes a hardware interface for a Franka Panda with a wrist-mou
 - Multi-object grasping and pick-and-place tasks.
 - Separately validated simulation-to-real experiments.
 
+
+## Real-robot research update — December 2026
+
+A separate five-cube experimental implementation has been developed locally for the physical Franka Panda. The lab setup uses a Logitech RGB camera and a persistent libfranka feedback bridge. Real demonstration capture, offline training and read-only live policy prediction have been demonstrated. The latest lab scripts and checkpoints are not yet included in this repository.
+
+| Preliminary black-cube experiment | Result |
+|---|---:|
+| Real demonstrations recorded (all colours) | 6 (2,398 samples) |
+| Black-cube demonstrations used | 5 (1,850 samples) |
+| Training / validation | 4 / 1 demonstrations |
+| Best validation epoch | 3 of 30 |
+| Best validation loss | 0.3136 |
+| Held-out validation replay XYZ MAE | 1.285 / 2.358 / 1.499 mm |
+| Held-out validation replay gripper agreement | 59.09% |
+
+The recorded trial uses 64 × 64 RGB images. The real checkpoint has shown overfitting, and the grasp-confirmation workflow is still being investigated. These are preliminary validation-replay metrics, not independent testing or real autonomous manipulation success. Physical policy predictions were displayed in read-only mode. The simulation runner remains simulation-only; no real autonomous deployment is claimed.
